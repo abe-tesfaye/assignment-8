@@ -1,0 +1,62 @@
+.player-throw {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  }
+  
+  .throws-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  
+  .throw-button {
+    flex: 1 1 90px;
+    border-radius: 0.5rem;
+    border: 2px solid transparent;
+    background-color: #f0f0f0;
+    padding: 0.5rem;
+    cursor: pointer;
+    text-align: center;
+    transition: transform 0.15s ease, border-color 0.15s ease,
+      box-shadow 0.15s ease, background-color 0.15s ease;
+  }
+  
+  .throw-button:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+  
+  .throw-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+  }
+  
+  .throw-button.selected {
+    border-color: #2563eb;
+    background-color: #e0ecff;
+  }
+  
+  .throw-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+  
+  .throw-image {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 0.25rem;
+  }
+  
+  .throw-label {
+    display: block;
+    font-weight: 600;
+  }
+  
+  .hint-text {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: #666666;
+  }
